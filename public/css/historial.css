@@ -1,0 +1,215 @@
+/* 🎨 ===== Estilos Generales ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f8fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🧭 ===== Encabezado ===== */
+.modulo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 20px 40px;
+  border-bottom: 3px solid #1e3a8a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.modulo-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.btn-volver {
+  background: white;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-volver:hover {
+  background: #eff6ff;
+  transform: scale(1.05);
+}
+
+/* 📋 ===== Contenedor Principal ===== */
+.historial-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ✏️ ===== Títulos ===== */
+.historial-container h2,
+.historial-container h3 {
+  color: #1e40af;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* 🧾 ===== Formulario ===== */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+form label {
+  font-weight: 600;
+  color: #374151;
+  flex: 1 1 100%;
+}
+
+form select,
+form input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  font-size: 0.95rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+form select:focus,
+form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+  outline: none;
+}
+
+form button {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* 💬 ===== Mensaje ===== */
+.mensaje {
+  text-align: center;
+  color: #ef4444;
+  font-weight: 600;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* 🧾 ===== Tabla de Resultados ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+table thead {
+  background: #2563eb;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+table th,
+table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+table tbody tr:hover {
+  background: #f3f4f6;
+  transition: background 0.3s ease;
+}
+
+/* 🟢 Estados */
+td:nth-child(6) {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+td:nth-child(6):contains("Pendiente"),
+td:nth-child(6):contains("pendiente") {
+  color: #ca8a04;
+}
+
+td:nth-child(6):contains("En proceso"),
+td:nth-child(6):contains("proceso") {
+  color: #2563eb;
+}
+
+td:nth-child(6):contains("Resuelto"),
+td:nth-child(6):contains("Cerrado"),
+td:nth-child(6):contains("Completado") {
+  color: #16a34a;
+}
+
+td:nth-child(6):contains("Rechazado"),
+td:nth-child(6):contains("Anulado") {
+  color: #dc2626;
+}
+
+/* 📱 ===== Responsivo ===== */
+@media (max-width: 768px) {
+  .historial-container {
+    padding: 20px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  form select,
+  form input,
+  form button {
+    width: 100%;
+  }
+
+  .modulo-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+/* ✨ Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

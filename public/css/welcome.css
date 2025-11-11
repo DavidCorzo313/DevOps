@@ -1,0 +1,26 @@
+/* public/css/welcome.css */
+
+/* Fondo general y animación suave */
+body {
+    background-color: #f9fafb;
+    transition: background 0.5s ease;
+}
+
+/* Personalización del encabezado */
+h1 {
+    letter-spacing: -0.5px;
+}
+
+/* Estilo de botones personalizados */
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.05);
+}
+
+/* Footer más sutil */
+footer p {
+    color: #6b7280;
+}
